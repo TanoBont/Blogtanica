@@ -1,7 +1,7 @@
 # 🌿 Blogtanica
 
 Sistema agentico basato su **LangGraph** per supportare un blogger di botanica nella creazione dei post.
-Progetto sviluppato per il corso universitario di Artificial Intelligence (primo mini progetto: *Supporto per Blogger*).
+Mini progetto sviluppato per il corso universitario di Artificial Intelligence.
 
 ## Funzionalità
 
@@ -17,43 +17,18 @@ Il sistema parte da un menu iniziale con tre percorsi:
 
 Il workflow usa *conditional edges* (routing) per le scelte dell'utente e una *reflection* di base per migliorare le bozze. Il controllo umano (human-in-the-loop) è implementato tramite i tool di input.
 
-## Struttura del progetto
 
-| Elemento | Descrizione |
-|---|---|
-| `Blogtanica.ipynb` | Notebook con l'intero sistema (stato, tool, nodi, grafo, test) |
-| `blogtanica.py` | Stessa logica come script da terminale |
-| `requirements.txt` | Dipendenze Python |
-| `docs/assignment.pdf` | Traccia dell'esercizio (opzionale) |
-
-### Stato (`BlogState`)
-
-`topic`, `resources`, `selected_resource`, `draft`, `improved_draft`, `past_topics`, `plan_topic`, `planned_posts`.
-
-### Tool
-
-- `get_user_choice`: scelta tra opzioni numerate
-- `get_user_input`: input testuale libero
-- Tavily Search per la ricerca web
-
-## Installazione
 
 ```bash
-git clone https://github.com/<tuo-utente>/blogtanica.git
+git clone https://github.com/TanoBont/blogtanica.git
 cd blogtanica
 pip install -r requirements.txt
 ```
 
-Imposta le chiavi API come variabili d'ambiente:
-
-OPENAI_API_KEY="..."
-TAVILY_API_KEY="..."
-
-e avvia lo script da terminale
+Imposta le chiavi API come variabili d'ambiente (OPENAI_API_KEY="...", TAVILY_API_KEY="...") e avvia lo script da terminale:
 
 ```bash
-python blogtanica.py            # avvio
-python blogtanica.py --grafo    # salva anche il grafo in grafo.png
+python blogtanica.py      
 ```
 
 ## Utilizzo
@@ -71,14 +46,10 @@ Gli altri due percorsi funzionano in modo analogo.
 - Automatizzare il flusso e inviare i post via email al blogger
 - Servizio che rileva eventi imminenti o novità e le comunica all'agente tramite endpoint
 - Ciclo finale per ricominciare senza rilanciare il grafo
-- Prompt in inglese per risparmiare token (circa 20-30%)
 
 ## Autori
 
 - Luca Bonafede
-- Bontempo
-- Pulvirenti
+- Gaetano Bontempo
+- Salvatore Pulvirenti
 
-## Licenza
-
-Progetto universitario a scopo didattico. Vedi `LICENSE` se presente.
