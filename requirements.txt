@@ -1,0 +1,8 @@
+langgraph
+langsmith
+langchain-openai
+langchain-core
+langchain-community
+tavily-python
+ipython
+langchain-tavily
